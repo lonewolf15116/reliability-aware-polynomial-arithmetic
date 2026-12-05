@@ -1,0 +1,38 @@
+name: ISC-009D fault tolerance
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify archive and CPU
+        shell: bash
+        run: |
+          mkdir -p isc009d/ci_logs
+          python3 verify_archive.py
+          lscpu | tee isc009d/ci_logs/cpu.txt
+          gcc --version | tee isc009d/ci_logs/compiler.txt
+          for f in avx2 avx512f avx512dq; do
+            grep -qw "$f" /proc/cpuinfo || { echo "HOLD: missing $f" | tee isc009d/ci_logs/status.txt; exit 2; }
+          done
+      - name: Execute comparison
+        shell: bash
+        run: |
+          set -o pipefail
+          bash isc009d/run.sh 2>&1 | tee isc009d/ci_logs/execution.log
+      - name: Preserve logs and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isc009d-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            isc009d/ci_logs/
+            isc009d/results/
+          if-no-files-found: warn
+          retention-days: 30
