@@ -1,0 +1,40 @@
+name: ISC-009B native baseline
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify archive and record CPU
+        shell: bash
+        run: |
+          mkdir -p isc009b/ci_logs
+          python3 verify_archive.py
+          (cd isc009b && sha256sum -c SHA256SUMS)
+          lscpu | tee isc009b/ci_logs/cpu.txt
+          gcc --version | tee isc009b/ci_logs/compiler.txt
+          for f in avx2 avx512f avx512dq; do
+            if ! grep -qw "$f" /proc/cpuinfo; then
+              echo "HOLD: hosted CPU lacks $f; no substitution or timing results" | tee isc009b/ci_logs/status.txt
+              exit 2
+            fi
+          done
+      - name: Execute unchanged benchmark
+        shell: bash
+        run: |
+          set -o pipefail
+          bash isc009b/run.sh 2>&1 | tee isc009b/ci_logs/execution.log
+      - name: Preserve logs and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isc009b-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            isc009b/ci_logs/
+            isc009b/results/
+          if-no-files-found: warn
+          retention-days: 30
