@@ -1,0 +1,166 @@
+{
+  "model": "path adjacency plus binary diagonal",
+  "energies": [
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "eta": "1/4",
+  "quantisation": "round(2**b * component), ties to even, no clipping",
+  "validation": {
+    "direct_inverse_checks": 240,
+    "max_absolute_error": 2.482534153247273e-16
+  },
+  "rows": [
+    {
+      "d": 8,
+      "b": 8,
+      "m": 6,
+      "distinct": 134,
+      "max_bucket": 4,
+      "singletons": 16,
+      "optimal_original_guess": 0.5234375,
+      "random_preimage_success": 0.0078125,
+      "random_100_preimage_success": 0.537632080545017,
+      "effective_collision_bits": 7.0
+    },
+    {
+      "d": 8,
+      "b": 16,
+      "m": 6,
+      "distinct": 134,
+      "max_bucket": 4,
+      "singletons": 16,
+      "optimal_original_guess": 0.5234375,
+      "random_preimage_success": 0.0078125,
+      "random_100_preimage_success": 0.537632080545017,
+      "effective_collision_bits": 7.0
+    },
+    {
+      "d": 8,
+      "b": 24,
+      "m": 6,
+      "distinct": 134,
+      "max_bucket": 4,
+      "singletons": 16,
+      "optimal_original_guess": 0.5234375,
+      "random_preimage_success": 0.0078125,
+      "random_100_preimage_success": 0.537632080545017,
+      "effective_collision_bits": 7.0
+    },
+    {
+      "d": 8,
+      "b": 8,
+      "m": 1,
+      "energy": 0,
+      "distinct": 134,
+      "max_bucket": 4,
+      "singletons": 16,
+      "optimal_original_guess": 0.5234375,
+      "random_preimage_success": 0.0078125,
+      "random_100_preimage_success": 0.537632080545017,
+      "effective_collision_bits": 7.0
+    },
+    {
+      "d": 12,
+      "b": 8,
+      "m": 6,
+      "distinct": 2072,
+      "max_bucket": 4,
+      "singletons": 64,
+      "optimal_original_guess": 0.505859375,
+      "random_preimage_success": 0.00048828125,
+      "random_100_preimage_success": 0.04765347613263235,
+      "effective_collision_bits": 11.0
+    },
+    {
+      "d": 12,
+      "b": 16,
+      "m": 6,
+      "distinct": 2072,
+      "max_bucket": 4,
+      "singletons": 64,
+      "optimal_original_guess": 0.505859375,
+      "random_preimage_success": 0.00048828125,
+      "random_100_preimage_success": 0.04765347613263235,
+      "effective_collision_bits": 11.0
+    },
+    {
+      "d": 12,
+      "b": 24,
+      "m": 6,
+      "distinct": 2072,
+      "max_bucket": 4,
+      "singletons": 64,
+      "optimal_original_guess": 0.505859375,
+      "random_preimage_success": 0.00048828125,
+      "random_100_preimage_success": 0.04765347613263235,
+      "effective_collision_bits": 11.0
+    },
+    {
+      "d": 12,
+      "b": 8,
+      "m": 1,
+      "energy": 0,
+      "distinct": 1906,
+      "max_bucket": 6,
+      "singletons": 61,
+      "optimal_original_guess": 0.46533203125,
+      "random_preimage_success": 0.0005714893341064453,
+      "random_100_preimage_success": 0.05536263309902523,
+      "effective_collision_bits": 10.772985806350867
+    },
+    {
+      "d": 16,
+      "b": 8,
+      "m": 6,
+      "distinct": 32856,
+      "max_bucket": 4,
+      "singletons": 256,
+      "optimal_original_guess": 0.5013427734375,
+      "random_preimage_success": 3.053247928619385e-05,
+      "random_100_preimage_success": 0.00304862227799296,
+      "effective_collision_bits": 14.999295730988754
+    },
+    {
+      "d": 16,
+      "b": 16,
+      "m": 6,
+      "distinct": 32856,
+      "max_bucket": 4,
+      "singletons": 256,
+      "optimal_original_guess": 0.5013427734375,
+      "random_preimage_success": 3.053247928619385e-05,
+      "random_100_preimage_success": 0.00304862227799296,
+      "effective_collision_bits": 14.999295730988754
+    },
+    {
+      "d": 16,
+      "b": 24,
+      "m": 6,
+      "distinct": 32856,
+      "max_bucket": 4,
+      "singletons": 256,
+      "optimal_original_guess": 0.5013427734375,
+      "random_preimage_success": 3.053247928619385e-05,
+      "random_100_preimage_success": 0.00304862227799296,
+      "effective_collision_bits": 14.999295730988754
+    },
+    {
+      "d": 16,
+      "b": 8,
+      "m": 1,
+      "energy": 0,
+      "distinct": 5900,
+      "max_bucket": 58,
+      "singletons": 47,
+      "optimal_original_guess": 0.09002685546875,
+      "random_preimage_success": 0.0002822224050760269,
+      "random_100_preimage_success": 0.027714171494657682,
+      "effective_collision_bits": 11.790879854374783
+    }
+  ]
+}
