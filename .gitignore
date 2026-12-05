@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+/build/
+/bench
+/validate
+/isc006/bench
+/isc006/bench_lazy
+/isc007/bench
+/isc007/bench_moment
+/isc007/stress
+/isc008/bench
+/isc008/validate
+*_rerun.csv

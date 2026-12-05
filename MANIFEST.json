@@ -1,0 +1,299 @@
+{
+  "scope": "All available PM-001\u2013005 and ISC-001\u2013008 source files, data, generated binaries and original packages from this conversation. Original bytes preserved.",
+  "files": [
+    {
+      "original_path": "prime_morph/pilot.py",
+      "repository_path": "prime_morph/pilot.py",
+      "bytes": 3570,
+      "sha256": "42e085b8d2965937344453b67af79f7d2bbb3d2b2b20cadbb88f34b172f7ee27"
+    },
+    {
+      "original_path": "prime_morph/results.json",
+      "repository_path": "prime_morph/results.json",
+      "bytes": 1568,
+      "sha256": "678a081deeb7c78dd295372910191519b34380a5a8ba535cdb155de4d9d19905"
+    },
+    {
+      "original_path": "pm002/experiment.py",
+      "repository_path": "pm002/experiment.py",
+      "bytes": 3815,
+      "sha256": "5e252b4bc68ff57140835992e8e1fc31753ddabe0675024b689e680e17e61043"
+    },
+    {
+      "original_path": "pm002/results.json",
+      "repository_path": "pm002/results.json",
+      "bytes": 2631,
+      "sha256": "a56e1f6efb9e32eaa255d34a050befa384828ae85c6a4c0ec19f4e81e061b61c"
+    },
+    {
+      "original_path": "pm003/experiment.py",
+      "repository_path": "pm003/experiment.py",
+      "bytes": 2135,
+      "sha256": "e212ec4024ca8ec1337f61d488d9ef00bcc6650355ef39c9e4f695cbaa8a5319"
+    },
+    {
+      "original_path": "pm003/results.json",
+      "repository_path": "pm003/results.json",
+      "bytes": 15128,
+      "sha256": "314479906018a0b21741c218a8a7fa13a95b2d8cca22dd512c3cce3b15661458"
+    },
+    {
+      "original_path": "pm004/corral_response.png",
+      "repository_path": "pm004/corral_response.png",
+      "bytes": 86470,
+      "sha256": "8b0ddce92a80c4a2f0709173482eedd34799e0522f1e7a3e84ef682af0688351"
+    },
+    {
+      "original_path": "pm004/experiment.py",
+      "repository_path": "pm004/experiment.py",
+      "bytes": 6281,
+      "sha256": "7eca5a7831cf241cc6115a19e87c391239c709112bd4a49a4b7bab0ff2e00640"
+    },
+    {
+      "original_path": "pm004/results.json",
+      "repository_path": "pm004/results.json",
+      "bytes": 6766,
+      "sha256": "bb344a34d4892c41d0250cf927052aaea99a2ef76f3054c63ec93d71cf2e7bf3"
+    },
+    {
+      "original_path": "pm005/experiment.py",
+      "repository_path": "pm005/experiment.py",
+      "bytes": 1682,
+      "sha256": "2a135603f1e6ae73841bd18a2b815fcd1090fb97723ac6ca1c1d9dec418bbf56"
+    },
+    {
+      "original_path": "pm005/results.json",
+      "repository_path": "pm005/results.json",
+      "bytes": 3517,
+      "sha256": "1f7cc214e56ef0e9f1a1dbeac4e4170796f09297fc87fdd36732c61137c02a5e"
+    },
+    {
+      "original_path": "isc001/audit.py",
+      "repository_path": "isc001/audit.py",
+      "bytes": 1848,
+      "sha256": "1b6f2b4cd47296f692cd389597e51b1921829836ef9917231a517b73ffb063d1"
+    },
+    {
+      "original_path": "isc001/results.json",
+      "repository_path": "isc001/results.json",
+      "bytes": 1501,
+      "sha256": "63d55b89beb1701d095e054843412050dd34328bca99ec497148110e367a7811"
+    },
+    {
+      "original_path": "isc002/audit.py",
+      "repository_path": "isc002/audit.py",
+      "bytes": 2785,
+      "sha256": "56a3a445e54aabfdbc4a432fdc8280b0d90951d62ce7a42e4ee3aad39978953d"
+    },
+    {
+      "original_path": "isc002/results.json",
+      "repository_path": "isc002/results.json",
+      "bytes": 4286,
+      "sha256": "813be51167d4f3d1f1d11b7993a7f8ac8fba1465999ea110f92fdc6dda35991e"
+    },
+    {
+      "original_path": "isc003/pilot.py",
+      "repository_path": "isc003/pilot.py",
+      "bytes": 2041,
+      "sha256": "72ca6478390fd9a6e26e71a0f1fd3ac4e7773dc6911b1ac847ea7205baa5a818"
+    },
+    {
+      "original_path": "isc003/results.json",
+      "repository_path": "isc003/results.json",
+      "bytes": 4213,
+      "sha256": "5d2aa81fd7cc1da470d421435ef5de05afd29db619da548c22fb57a1b049e2c5"
+    },
+    {
+      "original_path": "isc004/break_even.py",
+      "repository_path": "isc004/break_even.py",
+      "bytes": 1490,
+      "sha256": "8f3ebc558508b5c29af292deeebf124ea22d68c8f9d5ca6b5ca7ac060b8624cd"
+    },
+    {
+      "original_path": "isc004/results.json",
+      "repository_path": "isc004/results.json",
+      "bytes": 12619,
+      "sha256": "1f8d133c82d5cd667ab8bc79bfc6fc4b0d1013e008149faf3a550c97dabb3b80"
+    },
+    {
+      "original_path": "isc005/pilot.py",
+      "repository_path": "isc005/pilot.py",
+      "bytes": 2000,
+      "sha256": "cd8bfefcf0149f42401ee96557128506386a1b19150e74e48f2551fbd8915890"
+    },
+    {
+      "original_path": "isc005/results.json",
+      "repository_path": "isc005/results.json",
+      "bytes": 1533,
+      "sha256": "1bfef7f5d91be0b56ce043a875eafa94148efe2eb1831a1e968d3b60f6dca226"
+    },
+    {
+      "original_path": "isc006/bench",
+      "repository_path": "archive/generated-binaries/isc006/bench",
+      "bytes": 29096,
+      "sha256": "37694910ecb60bcb10924985c76c5fe6c8ecbef464085da9ba9fdd17a4da5cfc"
+    },
+    {
+      "original_path": "isc006/bench.c",
+      "repository_path": "isc006/bench.c",
+      "bytes": 5930,
+      "sha256": "813a2e3df39e436db11024d48fd2b2270db8f480664dfc990a2ea6f9f599cd1c"
+    },
+    {
+      "original_path": "isc006/bench_lazy",
+      "repository_path": "archive/generated-binaries/isc006/bench_lazy",
+      "bytes": 29128,
+      "sha256": "ea26a2d86ac67e8af65e759cde0a1928130172f1c553db50f55471a1ca363fbf"
+    },
+    {
+      "original_path": "isc006/bench_lazy.c",
+      "repository_path": "isc006/bench_lazy.c",
+      "bytes": 6589,
+      "sha256": "1e5fce7e793ae4be3b47d3d6571eae9ed2b6bd11f1085f0cd149a7f43ef7b704"
+    },
+    {
+      "original_path": "isc006/summarize.py",
+      "repository_path": "isc006/summarize.py",
+      "bytes": 2067,
+      "sha256": "c40e040a5650490f25df10374232fe1418e6bbd7695edd5896c1b211fcad125b"
+    },
+    {
+      "original_path": "isc006/summary.json",
+      "repository_path": "isc006/summary.json",
+      "bytes": 24423,
+      "sha256": "b05e8e0197da50bb76ae7cfeb2df6afdaafbc50e7a563ca7251ec0981c9d3d66"
+    },
+    {
+      "original_path": "isc006/timings.csv",
+      "repository_path": "isc006/timings.csv",
+      "bytes": 5059,
+      "sha256": "a677e373ac673a4e3012c3e0303c64d861b63cb99f67be9ca92546f08d449ff5"
+    },
+    {
+      "original_path": "isc006/timings_lazy.csv",
+      "repository_path": "isc006/timings_lazy.csv",
+      "bytes": 7316,
+      "sha256": "4d36bc354f2f1a5d74a3a2d71c9b08485c15fc5e5c30323f5c287011b23abfb9"
+    },
+    {
+      "original_path": "isc007/README.md",
+      "repository_path": "isc007/README.md",
+      "bytes": 1124,
+      "sha256": "c7c5da0a4cfb09564944d4adb5afa4548da936aeb61edd8e1d56b4df8b146799"
+    },
+    {
+      "original_path": "isc007/bench",
+      "repository_path": "archive/generated-binaries/isc007/bench",
+      "bytes": 33312,
+      "sha256": "52b863a71e1cc1c77e9729e0f5a46b07e9f5b947bf05938a0cbe68dd985215e7"
+    },
+    {
+      "original_path": "isc007/bench.c",
+      "repository_path": "isc007/bench.c",
+      "bytes": 9590,
+      "sha256": "6872f3c03b990ad32f42ef95ddf40d1146b4238f785b9e9a28b9411db4451f79"
+    },
+    {
+      "original_path": "isc007/bench_moment",
+      "repository_path": "archive/generated-binaries/isc007/bench_moment",
+      "bytes": 33288,
+      "sha256": "a4f01bfd45c22695f6474bed1507dc365f3ec6ced385ff02ca6571cc77b7deda"
+    },
+    {
+      "original_path": "isc007/bench_moment.c",
+      "repository_path": "isc007/bench_moment.c",
+      "bytes": 9680,
+      "sha256": "8871243fd4fc93292bd3c360b46136b97e20770feb6d12ffb136468a5f61c8ee"
+    },
+    {
+      "original_path": "isc007/stress",
+      "repository_path": "archive/generated-binaries/isc007/stress",
+      "bytes": 33448,
+      "sha256": "e0c0ff6c1520607d1834bf5879e942ffc25b271b9c6030de72d0680df4f13b55"
+    },
+    {
+      "original_path": "isc007/stress.c",
+      "repository_path": "isc007/stress.c",
+      "bytes": 1052,
+      "sha256": "32dc726ab73c85685dbadee2ab0c2aabcb0af11e1b6a0f634cd5aa7ced1e65b5"
+    },
+    {
+      "original_path": "isc007/summary.json",
+      "repository_path": "isc007/summary.json",
+      "bytes": 5637,
+      "sha256": "24d3f1e6c922a2fadb0878f5693443d1601fce93aa1215a03d4ca0a13428c31e"
+    },
+    {
+      "original_path": "isc007/timings.csv",
+      "repository_path": "isc007/timings.csv",
+      "bytes": 2488,
+      "sha256": "07d6c3189c75bee080e860bc6c72c65105effd1d84bfd45788df2f2c34053fc0"
+    },
+    {
+      "original_path": "isc007/timings_moment.csv",
+      "repository_path": "isc007/timings_moment.csv",
+      "bytes": 2485,
+      "sha256": "4a0b99c7b7ea5120a9be4249fc1c7a656d192c4491826695d3068dceaf862cb0"
+    },
+    {
+      "original_path": "isc008/README.md",
+      "repository_path": "isc008/README.md",
+      "bytes": 1080,
+      "sha256": "a924e573369f97bfdb8092806bebe727c26eef5295050be69e110a3464b910fd"
+    },
+    {
+      "original_path": "isc008/bench",
+      "repository_path": "archive/generated-binaries/isc008/bench",
+      "bytes": 33288,
+      "sha256": "45c501613bbbfc3f8b1a9739ef64ac1ad3c9ee3c73b59dc99a7cf1f159efe6f5"
+    },
+    {
+      "original_path": "isc008/faults.csv",
+      "repository_path": "isc008/faults.csv",
+      "bytes": 566,
+      "sha256": "4a045f4825435e9aaae6fd0a9aba1379730f7c2596d3a031c5a0a4d57b4ea141"
+    },
+    {
+      "original_path": "isc008/summary.json",
+      "repository_path": "isc008/summary.json",
+      "bytes": 3278,
+      "sha256": "2ebcacc37e46e3e33bc61e418896c74b97611d8f734b6451397308710a5a5c7e"
+    },
+    {
+      "original_path": "isc008/timings.csv",
+      "repository_path": "isc008/timings.csv",
+      "bytes": 2487,
+      "sha256": "dbcd4142b0df4ca1fc77815d1c7a85b118892ba348b669de5e6d3cf199b20765"
+    },
+    {
+      "original_path": "isc008/validate",
+      "repository_path": "archive/generated-binaries/isc008/validate",
+      "bytes": 37688,
+      "sha256": "724973287fe9ee0d7d4422450409b2d7666aacf6a86f2bbfb6804b32e64f07b2"
+    },
+    {
+      "original_path": "isc008/validate.c",
+      "repository_path": "isc008/validate.c",
+      "bytes": 1928,
+      "sha256": "caef0552e2334bdf39f5fe3e6d63a8342bf2041e4724cce16e6597a510889a91"
+    },
+    {
+      "original_path": "isc006_reproducibility.zip",
+      "repository_path": "archive/original-packages/isc006_reproducibility.zip",
+      "bytes": 16715,
+      "sha256": "f36697f3e2de6abba4d958ff0a4bb38586fef20cc5305a1bfed7d67719d3afbe"
+    },
+    {
+      "original_path": "isc007_reproducibility.zip",
+      "repository_path": "archive/original-packages/isc007_reproducibility.zip",
+      "bytes": 12878,
+      "sha256": "17e073831dbb60e571d7ed9bd9b5ec46b5369af108817f376914f94b0ad316eb"
+    },
+    {
+      "original_path": "isc008_validation.zip",
+      "repository_path": "archive/original-packages/isc008_validation.zip",
+      "bytes": 8966,
+      "sha256": "b3fb5953b2feaf6980c6603bf222bdb00e0f3ebe039efb135c1faa4e8ae9379f"
+    }
+  ]
+}
