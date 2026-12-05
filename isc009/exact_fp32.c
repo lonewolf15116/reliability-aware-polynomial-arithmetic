@@ -1,0 +1,9 @@
+#define main archived_main
+#include "../isc007/bench_moment.c"
+#undef main
+#include <float.h>
+/* Exact for |a|<=1664, |b|<=3, binary32, no arithmetic faults.
+   Ordinary convolution, then fold into R_q. Includes input conversions. */
+__attribute__((noinline)) static void fp32_product(const int32_t *a,const int32_t*b,int*out,int32_t *ordinary){float bf[N],c[2*N]={0};for(int j=0;j<N;j++)bf[j]=(float)b[j];for(int i=0;i<N;i++){float ai=(float)a[i];for(int j=0;j<N;j++)c[i+j]+=ai*bf[j];}for(int j=0;j<D;j++)ordinary[j]=(int32_t)c[j];fold(ordinary,out);}
+int main(void){assert(FLT_RADIX==2&&FLT_MANT_DIG==24);for(int i=0;i<128;i++){zetas[i]=powq(17,rev7(i));gammas[i]=powq(17,2*rev7(i)+1);}for(int k=0;k<CASES;k++){struct item*t=&items[k];for(int j=0;j<N;j++){t->a[j]=k==0?1664:k==1?-1664:(int)(rng()%Q)-1664;int b=0;for(int l=0;l<3;l++)b+=rng()&1;for(int l=0;l<3;l++)b-=rng()&1;t->b[j]=k<2?3:b;t->cached[j]=modq(t->b[j]);}ntt(t->cached);for(int i=0;i<N;i++)for(int j=0;j<N;j++)t->c[i+j]+=t->a[i]*t->b[j];fold(t->c,t->exact);int out[N];int32_t ordinary[D];fp32_product(t->a,t->b,out,ordinary);assert(!memcmp(t->c,ordinary,sizeof ordinary));assert(!memcmp(t->exact,out,sizeof out));for(int m=0;m<2;m++){digital(t->a,t->b,out,m,t->cached);assert(!memcmp(out,t->exact,sizeof out));}}
+puts("mode,batch,ns_per_operation");for(int batch=0;batch<15;batch++)for(int i=0;i<3;i++){int m=(i+batch)%3;uint64_t start=now(),acc=0;for(int r=0;r<8;r++)for(int k=0;k<CASES;k++){struct item*t=&items[k];int out[N];int32_t ordinary[D];if(m<2)digital(t->a,t->b,out,m,t->cached);else fp32_product(t->a,t->b,out,ordinary);acc+=out[(r+k)%N];}sink^=acc;printf("%d,%d,%.6f\n",m,batch,(double)(now()-start)/(8*CASES));}fprintf(stderr,"validated %d exact ordinary and negacyclic FP32 cases; sink=%llu\n",CASES,(unsigned long long)sink);}

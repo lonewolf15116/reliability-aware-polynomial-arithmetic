@@ -1,0 +1,116 @@
+{
+  "timings.csv": {
+    "0": {
+      "median_us": 5.477331055,
+      "min_us": 4.992032715000001,
+      "max_us": 7.412516601999999,
+      "batches": 15
+    },
+    "1": {
+      "median_us": 3.461458984,
+      "min_us": 3.162636719,
+      "max_us": 4.08312207,
+      "batches": 15
+    },
+    "2": {
+      "median_us": 11.104682129,
+      "min_us": 9.272800780999999,
+      "max_us": 12.853350098,
+      "batches": 15
+    },
+    "3": {
+      "median_us": 5.936398438,
+      "min_us": 5.208091309,
+      "max_us": 7.582175293000001,
+      "batches": 15
+    },
+    "4": {
+      "median_us": 3.436010742,
+      "min_us": 2.881496094,
+      "max_us": 5.431358398,
+      "batches": 15
+    },
+    "5": {
+      "median_us": 4.618439940999999,
+      "min_us": 4.0178583979999996,
+      "max_us": 5.656320801,
+      "batches": 15
+    },
+    "6": {
+      "median_us": 12.717987305000001,
+      "min_us": 11.770248535,
+      "max_us": 14.083358887000001,
+      "batches": 15
+    }
+  },
+  "fp32_timings.csv": {
+    "0": {
+      "median_us": 5.546986328,
+      "min_us": 5.102193359,
+      "max_us": 13.187783691,
+      "batches": 15
+    },
+    "1": {
+      "median_us": 3.4763471679999998,
+      "min_us": 3.1518979490000003,
+      "max_us": 4.463314940999999,
+      "batches": 15
+    },
+    "2": {
+      "median_us": 8.012430176,
+      "min_us": 7.484685547,
+      "max_us": 9.338422363,
+      "batches": 15
+    }
+  },
+  "go": {
+    "full": {
+      "median_us": 9.87,
+      "samples": 5
+    },
+    "cached": {
+      "median_us": 7.088,
+      "samples": 5
+    }
+  },
+  "budget_proxy_us": {
+    "no_noise": {
+      "full": 2.0413203129999995,
+      "cached": 0.025448241999999954
+    },
+    "gaussian_015": {
+      "full": 0.9520641704441664,
+      "cached": -1.0638079005558332
+    },
+    "gaussian_018": {
+      "full": -5.405250754250003,
+      "cached": -7.421122825250002
+    },
+    "ar1_09": {
+      "full": 1.0899659794766663,
+      "cached": -0.9259060915233333
+    },
+    "random_common_bias": {
+      "full": -4.225592292273332,
+      "cached": -6.241464363273332
+    },
+    "systematic_bias": {
+      "full": -5.633062975946669,
+      "cached": -7.648935046946669
+    },
+    "burst_up_to_8": {
+      "full": -7.233906627196668,
+      "cached": -9.249778698196668
+    },
+    "single_error": {
+      "full": 0.8588911140000004,
+      "cached": -1.1569809569999991
+    },
+    "two_cancelling_errors": {
+      "full": -7.240656250000002,
+      "cached": -9.256528321000001
+    }
+  },
+  "status": "PARTIAL_HOLD_NO_OPTIMIZED_THIRD_PARTY_ASSEMBLY",
+  "notes": "Same-host timing; weighted medians proxy only. Go 1.23.2 internal mlkem768 portable implementation uses canonical preconverted operands; not same API representation and not state-of-art assembly. AVX2 challenge fallback executes slower custom full multiplier. No physical accelerator or secure randomness included. CGLA results not directly comparable."
+}

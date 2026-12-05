@@ -1,0 +1,16 @@
+goos: linux
+goarch: amd64
+pkg: crypto/internal/mlkem768
+cpu: INTEL(R) XEON(R) PLATINUM 8573C
+BenchmarkISC009/full         	    5134	      9864 ns/op
+BenchmarkISC009/full         	    5150	     10160 ns/op
+BenchmarkISC009/full         	    5337	     10572 ns/op
+BenchmarkISC009/full         	    6438	      9703 ns/op
+BenchmarkISC009/full         	    5724	      9870 ns/op
+BenchmarkISC009/cached       	    8784	      6717 ns/op
+BenchmarkISC009/cached       	   10000	      7869 ns/op
+BenchmarkISC009/cached       	    8473	      8555 ns/op
+BenchmarkISC009/cached       	    9363	      7088 ns/op
+BenchmarkISC009/cached       	    9692	      6560 ns/op
+PASS
+ok  	crypto/internal/mlkem768	0.749s
