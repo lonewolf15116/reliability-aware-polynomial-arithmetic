@@ -1,0 +1,428 @@
+{
+  "status": "POST_HOC_COMPARISON_NOT_NEW_EXECUTION",
+  "source": {
+    "head_sha": "5c9d87880f948e20105209070adfb3b0eda588c5",
+    "run_id": 47583394117,
+    "job_id": 145872785203,
+    "artifact_id": 15959965221,
+    "artifact_sha256": "7bf9e46871c317613c4aae5991a8175dd29f0e43d18fdb33782f8f687d2424f4",
+    "upstream_pin": "0ba906cb14b1c241476134d7403a811b382ca498",
+    "cpu": "AMD EPYC 9V74 80-Core Processor (2 visible logical CPUs)",
+    "compiler": "GCC 13.3.0",
+    "retrieval": "Printed summary JSON in workflow job log; original artifact bytes not downloaded or verified."
+  },
+  "source_summary_from_log": {
+    "status": "SCREEN_ONLY_NOT_HARDWARE_VALIDATION",
+    "note": "Candidate generation excluded; mixed fault distribution synthetic; live points use Linux getrandom. Means are measured mixed-workload batch averages.",
+    "modes": {
+      "native_full": {
+        "mean_us": 0.40938648623511903,
+        "median_batch_mean_us": 0.3993720703125,
+        "path_counts": [
+          0,
+          0,
+          0
+        ]
+      },
+      "native_cached": {
+        "mean_us": 0.27989667038690474,
+        "median_batch_mean_us": 0.2755654296875,
+        "path_counts": [
+          0,
+          0,
+          0
+        ]
+      },
+      "hybrid_clean_full_pregen": {
+        "mean_us": 4.799841331845238,
+        "median_batch_mean_us": 4.7957861328125,
+        "path_counts": [
+          21504,
+          0,
+          0
+        ],
+        "remaining_candidate_budget_mean_us": -4.390454845610119,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -4.414634765624999,
+          -4.433764648437499,
+          -4.3580771484375,
+          -4.442029296875001,
+          -4.362095703125,
+          -4.35087890625,
+          -4.3491376953125,
+          -4.3948994140625,
+          -4.423955078125,
+          -4.359025390625,
+          -4.4317890625,
+          -4.3947910156250005,
+          -4.416875,
+          -4.3831923828125,
+          -4.4245703125,
+          -4.34196875,
+          -4.3484619140625,
+          -4.41522265625,
+          -4.376150390625,
+          -4.384893554687499,
+          -4.393138671875
+        ]
+      },
+      "hybrid_clean_cached_pregen": {
+        "mean_us": 4.711501860119047,
+        "median_batch_mean_us": 4.6986103515625,
+        "path_counts": [
+          21504,
+          0,
+          0
+        ],
+        "remaining_candidate_budget_mean_us": -4.431605189732143,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -4.429892578125,
+          -4.46923828125,
+          -4.410693359375,
+          -4.5345390624999995,
+          -4.41173046875,
+          -4.398546874999999,
+          -4.419623046875,
+          -4.397745117187499,
+          -4.426068359375,
+          -4.425872070312501,
+          -4.422732421875001,
+          -4.41996484375,
+          -4.4339990234375,
+          -4.51358984375,
+          -4.405049804687501,
+          -4.4073378906250005,
+          -4.3270244140625,
+          -4.4398671875,
+          -4.44903125,
+          -4.49530078125,
+          -4.4258623046875
+        ]
+      },
+      "hybrid_mixed_full_pregen": {
+        "mean_us": 4.941475539434524,
+        "median_batch_mean_us": 4.93775390625,
+        "path_counts": [
+          12906,
+          6450,
+          2148
+        ],
+        "remaining_candidate_budget_mean_us": -4.532089053199405,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -4.448767578125,
+          -4.5430869140625,
+          -4.562521484375,
+          -4.56946484375,
+          -4.5660029296874995,
+          -4.5038300781250005,
+          -4.47961328125,
+          -4.50492578125,
+          -4.53883203125,
+          -4.4994482421874995,
+          -4.4994873046875,
+          -4.5646181640625,
+          -4.5668134765625,
+          -4.5280849609375,
+          -4.548935546875,
+          -4.6532802734375,
+          -4.4026923828125,
+          -4.533150390625,
+          -4.496162109375001,
+          -4.521482421875,
+          -4.642669921875
+        ]
+      },
+      "hybrid_mixed_cached_pregen": {
+        "mean_us": 5.010613374255953,
+        "median_batch_mean_us": 4.913509765625,
+        "path_counts": [
+          12906,
+          6450,
+          2148
+        ],
+        "remaining_candidate_budget_mean_us": -4.730716703869048,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -4.6700732421875,
+          -4.6300234375,
+          -4.6438720703125,
+          -4.704205078125,
+          -4.6363408203125,
+          -4.587019531249999,
+          -4.596330078125001,
+          -4.6572607421875,
+          -4.6206337890625,
+          -4.7520791015625,
+          -4.626873046875001,
+          -4.8181923828125,
+          -4.6457001953125,
+          -6.3778310546874994,
+          -4.6208193359375,
+          -4.6841162109375,
+          -4.527057617187499,
+          -4.639118164062499,
+          -4.617767578125,
+          -4.604486328125001,
+          -4.685250976562499
+        ]
+      },
+      "hybrid_clean_full_live": {
+        "mean_us": 6.033720563616072,
+        "median_batch_mean_us": 5.982859375,
+        "path_counts": [
+          21504,
+          0,
+          0
+        ],
+        "remaining_candidate_budget_mean_us": -5.6243340773809525,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -5.52271875,
+          -5.5492666015625,
+          -5.675578125,
+          -5.6151669921875005,
+          -5.5886806640625,
+          -5.56663671875,
+          -5.5780849609375,
+          -5.5864521484375,
+          -5.5393505859375,
+          -5.808041015624999,
+          -5.532376953125,
+          -5.6004658203125,
+          -5.58776171875,
+          -6.1399677734375,
+          -5.6077421875,
+          -5.5428515625,
+          -5.8650087890625,
+          -5.5496591796875,
+          -5.5395849609375,
+          -5.5115634765624995,
+          -5.604056640625
+        ]
+      },
+      "hybrid_clean_cached_live": {
+        "mean_us": 5.916715262276786,
+        "median_batch_mean_us": 5.910037109375,
+        "path_counts": [
+          21504,
+          0,
+          0
+        ],
+        "remaining_candidate_budget_mean_us": -5.636818591889881,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -5.699626953125,
+          -5.608583984375,
+          -5.6407802734375,
+          -5.6593232421875,
+          -5.6338173828125,
+          -5.6162519531249995,
+          -5.693279296875001,
+          -5.641543945312501,
+          -5.6238115234375,
+          -5.650580078125,
+          -5.6278603515625,
+          -5.610294921875,
+          -5.6084765625,
+          -5.6368974609375,
+          -5.637708984375,
+          -5.645982421875,
+          -5.5332861328125,
+          -5.6680664062499995,
+          -5.6225888671875,
+          -5.5995751953125,
+          -5.7148544921874995
+        ]
+      },
+      "hybrid_mixed_full_live": {
+        "mean_us": 6.286133603050595,
+        "median_batch_mean_us": 6.2773779296875,
+        "path_counts": [
+          12906,
+          6450,
+          2148
+        ],
+        "remaining_candidate_budget_mean_us": -5.876747116815476,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -5.8874052734374995,
+          -5.8626904296874995,
+          -5.8734404296875,
+          -5.9305078125,
+          -5.8744560546875,
+          -5.83189453125,
+          -5.880705078125,
+          -5.8854013671875,
+          -5.9187021484375,
+          -5.862828125,
+          -5.8962949218750005,
+          -5.9162763671875,
+          -5.846740234375,
+          -5.903416015625,
+          -5.8766279296875,
+          -5.9313076171875005,
+          -5.75004296875,
+          -5.837028320312499,
+          -5.85415234375,
+          -5.8041767578125,
+          -5.9875947265625
+        ]
+      },
+      "hybrid_mixed_cached_live": {
+        "mean_us": 6.267068545386905,
+        "median_batch_mean_us": 6.24864453125,
+        "path_counts": [
+          12906,
+          6450,
+          2148
+        ],
+        "remaining_candidate_budget_mean_us": -5.987171875,
+        "positive_batches": 0,
+        "paired_batch_differences_us": [
+          -6.089522460937499,
+          -5.9411865234375,
+          -5.9556318359375,
+          -5.981969726562499,
+          -5.929363281250001,
+          -5.924521484375,
+          -5.9573427734375,
+          -5.9186923828125,
+          -6.0048066406250005,
+          -5.97590625,
+          -6.009099609375,
+          -6.007388671875,
+          -5.961822265625,
+          -6.02471875,
+          -6.025159179687501,
+          -5.9635634765625,
+          -6.082939453125,
+          -5.9415087890625,
+          -5.9726201171875,
+          -5.9778623046875,
+          -6.084983398437499
+        ]
+      }
+    }
+  },
+  "derived": {
+    "rows": [
+      {
+        "mode": "hybrid_clean_full_pregen",
+        "mean_us": 4.799841331845238,
+        "matched_native_mean_us": 0.40938648623511903,
+        "slowdown": 11.724474288310024,
+        "mean_budget_us": -4.390454845610119,
+        "min_budget_us": -4.442029296875001,
+        "max_budget_us": -4.34196875,
+        "positive_batches": 0,
+        "required_reduction_pct": 91.47083293110158
+      },
+      {
+        "mode": "hybrid_clean_cached_pregen",
+        "mean_us": 4.711501860119047,
+        "matched_native_mean_us": 0.27989667038690474,
+        "slowdown": 16.833004314078757,
+        "mean_budget_us": -4.431605189732143,
+        "min_budget_us": -4.5345390624999995,
+        "max_budget_us": -4.3270244140625,
+        "positive_batches": 0,
+        "required_reduction_pct": 94.05928982526535
+      },
+      {
+        "mode": "hybrid_mixed_full_pregen",
+        "mean_us": 4.941475539434524,
+        "matched_native_mean_us": 0.40938648623511903,
+        "slowdown": 12.070441271470143,
+        "mean_budget_us": -4.532089053199405,
+        "min_budget_us": -4.6532802734375,
+        "max_budget_us": -4.4026923828125,
+        "positive_batches": 0,
+        "required_reduction_pct": 91.71529874087028
+      },
+      {
+        "mode": "hybrid_mixed_cached_pregen",
+        "mean_us": 5.010613374255953,
+        "matched_native_mean_us": 0.27989667038690474,
+        "slowdown": 17.901654090167337,
+        "mean_budget_us": -4.730716703869048,
+        "min_budget_us": -6.3778310546874994,
+        "max_budget_us": -4.527057617187499,
+        "positive_batches": 0,
+        "required_reduction_pct": 94.41392401527153
+      },
+      {
+        "mode": "hybrid_clean_full_live",
+        "mean_us": 6.033720563616072,
+        "matched_native_mean_us": 0.40938648623511903,
+        "slowdown": 14.738445861036025,
+        "mean_budget_us": -5.6243340773809525,
+        "min_budget_us": -6.1399677734375,
+        "max_budget_us": -5.5115634765624995,
+        "positive_batches": 0,
+        "required_reduction_pct": 93.21502409800414
+      },
+      {
+        "mode": "hybrid_clean_cached_live",
+        "mean_us": 5.916715262276786,
+        "matched_native_mean_us": 0.27989667038690474,
+        "slowdown": 21.138926926490534,
+        "mean_budget_us": -5.636818591889881,
+        "min_budget_us": -5.7148544921874995,
+        "max_budget_us": -5.5332861328125,
+        "positive_batches": 0,
+        "required_reduction_pct": 95.2693909039118
+      },
+      {
+        "mode": "hybrid_mixed_full_live",
+        "mean_us": 6.286133603050595,
+        "matched_native_mean_us": 0.40938648623511903,
+        "slowdown": 15.355010031865927,
+        "mean_budget_us": -5.876747116815476,
+        "min_budget_us": -5.9875947265625,
+        "max_budget_us": -5.75004296875,
+        "positive_batches": 0,
+        "required_reduction_pct": 93.48746762180734
+      },
+      {
+        "mode": "hybrid_mixed_cached_live",
+        "mean_us": 6.267068545386905,
+        "matched_native_mean_us": 0.27989667038690474,
+        "slowdown": 22.390650580887066,
+        "mean_budget_us": -5.987171875,
+        "min_budget_us": -6.089522460937499,
+        "max_budget_us": -5.9186923828125,
+        "positive_batches": 0,
+        "required_reduction_pct": 95.5338501827472
+      }
+    ],
+    "native_cache_reduction_pct": 31.630212574688077,
+    "live_minus_pregen_us": {
+      "clean_full": 1.2338792317708336,
+      "clean_cached": 1.2052134021577388,
+      "mixed_full": 1.3446580636160705,
+      "mixed_cached": 1.256455171130952
+    },
+    "mixed_minus_clean_us": {
+      "full_pregen": 0.14163420758928602,
+      "cached_pregen": 0.2991115141369054,
+      "full_live": 0.252413039434523,
+      "cached_live": 0.3503532831101186
+    },
+    "hypothetical_half_clean_cached_us": 2.3557509300595236,
+    "hypothetical_half_clean_cached_slowdown": 8.416502157039378
+  },
+  "limitations": [
+    "256 cases repeatedly timed, not 215040 independent inputs.",
+    "Synthetic mixed-fault schedule; not a physical fault distribution.",
+    "Candidate generation excluded; no physical accelerator, side-channel resistance or energy measurements.",
+    "Differences between configurations are not instrumented component costs.",
+    "Cached hybrid mode caches native fallback operands only, not verifier operand evaluations.",
+    "Native baseline does not provide equivalent explicit fault detection; this is a latency screening test, not a matched fault-tolerance comparison.",
+    "One hosted CPU execution; no universal impossibility conclusion.",
+    "Combined-dot verification, verifier caching and batching are untested alternative designs."
+  ],
+  "decision": "STOP tested acceleration pipeline per predeclared ISC-009B rule; no publication claim."
+}
