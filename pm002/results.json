@@ -1,0 +1,118 @@
+{
+  "n_evaluated": 4800,
+  "primes": 2261,
+  "composites": 2539,
+  "full_correct": 4800,
+  "max_identity_error": 2.0463630789890885e-12,
+  "fixed32_correct": 4000,
+  "hard_count": 2900,
+  "hard_primes": 2100,
+  "hard_composites": 800,
+  "hard_fixed32_correct": 2100,
+  "max_phase_identity_error": 1.399144659095048e-14,
+  "train_counts": [
+    1365,
+    1067
+  ],
+  "test_counts": [
+    1535,
+    1033
+  ],
+  "auc": {
+    "magnitude_LR": 0.5181404102852868,
+    "magnitude_RF": 0.5,
+    "jacobi_LR": 0.5072816189260383,
+    "jacobi_RF": 0.45410034595403476,
+    "morph_LR": 0.5039416390584806,
+    "morph_RF": 0.4513196005908602,
+    "jacobi_plus_morph_LR": 0.504925120428258,
+    "jacobi_plus_morph_RF": 0.4478735590069538
+  },
+  "examples": [
+    {
+      "n": 97,
+      "prime": true,
+      "first_peak": null,
+      "peak_height": 1.0000000000000013,
+      "limited_peak": 1.0000000000000004
+    },
+    {
+      "n": 101,
+      "prime": true,
+      "first_peak": null,
+      "peak_height": 1.0000000000000027,
+      "limited_peak": 1.0000000000000018
+    },
+    {
+      "n": 121,
+      "prime": false,
+      "first_peak": 11,
+      "peak_height": 11.0,
+      "limited_peak": 11.0
+    },
+    {
+      "n": 143,
+      "prime": false,
+      "first_peak": 11,
+      "peak_height": 13.000000000000002,
+      "limited_peak": 13.000000000000002
+    },
+    {
+      "n": 169,
+      "prime": false,
+      "first_peak": 13,
+      "peak_height": 13.000000000000002,
+      "limited_peak": 13.000000000000002
+    },
+    {
+      "n": 997,
+      "prime": true,
+      "first_peak": null,
+      "peak_height": 1.0000000000000049,
+      "limited_peak": 1.0000000000000013
+    },
+    {
+      "n": 1009,
+      "prime": true,
+      "first_peak": null,
+      "peak_height": 1.000000000000003,
+      "limited_peak": 1.0000000000000013
+    },
+    {
+      "n": 1369,
+      "prime": false,
+      "first_peak": 37,
+      "peak_height": 37.000000000000014,
+      "limited_peak": 1.0
+    },
+    {
+      "n": 1517,
+      "prime": false,
+      "first_peak": 37,
+      "peak_height": 41.00000000000002,
+      "limited_peak": 1.0000000000000018
+    },
+    {
+      "n": 1763,
+      "prime": false,
+      "first_peak": 41,
+      "peak_height": 43.00000000000001,
+      "limited_peak": 1.0000000000000013
+    },
+    {
+      "n": 10201,
+      "prime": false,
+      "first_peak": 101,
+      "peak_height": 101.00000000000007,
+      "limited_peak": 1.000000000000007
+    },
+    {
+      "n": 10403,
+      "prime": false,
+      "first_peak": 101,
+      "peak_height": 103.00000000000003,
+      "limited_peak": 1.0000000000000058
+    }
+  ],
+  "seconds": 5.860915847000001
+}

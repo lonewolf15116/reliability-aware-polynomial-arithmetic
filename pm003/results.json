@@ -1,0 +1,561 @@
+{
+  "model": "equal-amplitude single-scattering ellipse plus programmable linear phase ramp; not a physical quantum-corral simulation",
+  "numbers": 13,
+  "hard_composites": 5,
+  "max_identity_error": 3.268496584496461e-13,
+  "hard_max_deviation": 2.9753977059954195e-14,
+  "rows": [
+    {
+      "n": 97,
+      "prime": true,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 1.1546319456101628e-14,
+      "max_identity_error": 1.2878587085651816e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999971,
+          "bright_channels": 97,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000009,
+          "bright_channels": 97,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.9999999999999964,
+          "bright_channels": 97,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 97,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 1.0000000000000013,
+          "bright_channels": 97,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 101,
+      "prime": true,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 1.2434497875801753e-14,
+      "max_identity_error": 1.2878587085651816e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.99999999999999,
+          "bright_channels": 101,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000044,
+          "bright_channels": 101,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.9999999999999978,
+          "bright_channels": 101,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 1.0,
+          "bright_channels": 101,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 0.9999999999999951,
+          "bright_channels": 101,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 121,
+      "prime": false,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 10.00000000000002,
+      "max_identity_error": 2.1316282072803006e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999976,
+          "bright_channels": 121,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 11.000000000000004,
+          "bright_channels": 11,
+          "dark_channels": 110
+        },
+        "13": {
+          "focus_energy": 1.0000000000000053,
+          "bright_channels": 121,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 0.9999999999999991,
+          "bright_channels": 121,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 0.9999999999999962,
+          "bright_channels": 121,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 1.0000000000000009,
+          "bright_channels": 121,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 0.9999999999999976,
+          "bright_channels": 121,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 143,
+      "prime": false,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 12.000000000000014,
+      "max_identity_error": 2.3092638912203256e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 143,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 11.0,
+          "bright_channels": 13,
+          "dark_channels": 130
+        },
+        "13": {
+          "focus_energy": 13.000000000000009,
+          "bright_channels": 11,
+          "dark_channels": 132
+        },
+        "37": {
+          "focus_energy": 0.9999999999999969,
+          "bright_channels": 143,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 143,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 1.0000000000000044,
+          "bright_channels": 143,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 1.000000000000008,
+          "bright_channels": 143,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 169,
+      "prime": false,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 12.00000000000003,
+      "max_identity_error": 3.019806626980426e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999996,
+          "bright_channels": 169,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 0.9999999999999958,
+          "bright_channels": 169,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 12.99999999999998,
+          "bright_channels": 13,
+          "dark_channels": 156
+        },
+        "37": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 169,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 1.0000000000000018,
+          "bright_channels": 169,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 1.0000000000000004,
+          "bright_channels": 169,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 0.9999999999999958,
+          "bright_channels": 169,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 221,
+      "prime": false,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 16.000000000000036,
+      "max_identity_error": 3.552713678800501e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999964,
+          "bright_channels": 221,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 0.999999999999994,
+          "bright_channels": 221,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 13.000000000000018,
+          "bright_channels": 17,
+          "dark_channels": 204
+        },
+        "37": {
+          "focus_energy": 0.9999999999999978,
+          "bright_channels": 221,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 1.0000000000000075,
+          "bright_channels": 221,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 1.0000000000000022,
+          "bright_channels": 221,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 221,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 997,
+      "prime": true,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 1.5765166949677223e-14,
+      "max_identity_error": 1.5765166949677223e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999958,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000058,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.999999999999994,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 1.0000000000000058,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 1.0000000000000013,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 0.9999999999999916,
+          "bright_channels": 997,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 1.0000000000000093,
+          "bright_channels": 997,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 1009,
+      "prime": true,
+      "hard_composite": false,
+      "first32_max_deviation_from_unit_energy": 1.4654943925052066e-14,
+      "max_identity_error": 1.4654943925052066e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999964,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000022,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 1.0000000000000089,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 0.9999999999999978,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 0.9999999999999913,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 0.9999999999999931,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 0.9999999999999998,
+          "bright_channels": 1009,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 1369,
+      "prime": false,
+      "hard_composite": true,
+      "first32_max_deviation_from_unit_energy": 1.3766765505351941e-14,
+      "max_identity_error": 6.394884621840902e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 1.0000000000000004,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 0.9999999999999962,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.9999999999999962,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 37.00000000000003,
+          "bright_channels": 37,
+          "dark_channels": 1332
+        },
+        "41": {
+          "focus_energy": 0.9999999999999982,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 0.9999999999999929,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 0.9999999999999989,
+          "bright_channels": 1369,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 1517,
+      "prime": false,
+      "hard_composite": true,
+      "first32_max_deviation_from_unit_energy": 1.865174681370263e-14,
+      "max_identity_error": 8.526512829121202e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999944,
+          "bright_channels": 1517,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000098,
+          "bright_channels": 1517,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.9999999999999916,
+          "bright_channels": 1517,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 36.99999999999999,
+          "bright_channels": 41,
+          "dark_channels": 1476
+        },
+        "41": {
+          "focus_energy": 40.999999999999964,
+          "bright_channels": 37,
+          "dark_channels": 1480
+        },
+        "101": {
+          "focus_energy": 1.0000000000000062,
+          "bright_channels": 1517,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 1.0000000000000107,
+          "bright_channels": 1517,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 1763,
+      "prime": false,
+      "hard_composite": true,
+      "first32_max_deviation_from_unit_energy": 1.5987211554602254e-14,
+      "max_identity_error": 5.684341886080802e-14,
+      "probes": {
+        "1": {
+          "focus_energy": 0.999999999999998,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.0000000000000009,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 1.0000000000000027,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 1.0000000000000036,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 41.00000000000004,
+          "bright_channels": 43,
+          "dark_channels": 1720
+        },
+        "101": {
+          "focus_energy": 0.9999999999999947,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        },
+        "103": {
+          "focus_energy": 1.0000000000000067,
+          "bright_channels": 1763,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 10201,
+      "prime": false,
+      "hard_composite": true,
+      "first32_max_deviation_from_unit_energy": 2.9753977059954195e-14,
+      "max_identity_error": 3.268496584496461e-13,
+      "probes": {
+        "1": {
+          "focus_energy": 0.9999999999999791,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 0.9999999999999845,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 0.9999999999999756,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 0.9999999999999791,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 0.9999999999999809,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 100.99999999999982,
+          "bright_channels": 101,
+          "dark_channels": 10100
+        },
+        "103": {
+          "focus_energy": 0.999999999999978,
+          "bright_channels": 10201,
+          "dark_channels": 0
+        }
+      }
+    },
+    {
+      "n": 10403,
+      "prime": false,
+      "hard_composite": true,
+      "first32_max_deviation_from_unit_energy": 1.554312234475219e-14,
+      "max_identity_error": 3.268496584496461e-13,
+      "probes": {
+        "1": {
+          "focus_energy": 0.999999999999998,
+          "bright_channels": 10403,
+          "dark_channels": 0
+        },
+        "11": {
+          "focus_energy": 1.000000000000003,
+          "bright_channels": 10403,
+          "dark_channels": 0
+        },
+        "13": {
+          "focus_energy": 1.0000000000000013,
+          "bright_channels": 10403,
+          "dark_channels": 0
+        },
+        "37": {
+          "focus_energy": 0.9999999999999976,
+          "bright_channels": 10403,
+          "dark_channels": 0
+        },
+        "41": {
+          "focus_energy": 1.0000000000000009,
+          "bright_channels": 10403,
+          "dark_channels": 0
+        },
+        "101": {
+          "focus_energy": 100.99999999999993,
+          "bright_channels": 103,
+          "dark_channels": 10300
+        },
+        "103": {
+          "focus_energy": 102.99999999999967,
+          "bright_channels": 101,
+          "dark_channels": 10302
+        }
+      }
+    }
+  ]
+}
