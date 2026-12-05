@@ -1,0 +1,452 @@
+{
+  "assumptions": {
+    "n": 256,
+    "secret_bound": 3,
+    "centered_max": 1664,
+    "adc_fom_J": 1e-14,
+    "sample_rate": 250000000.0,
+    "fixed_seconds": 2e-07,
+    "per_pass_seconds": 2e-08,
+    "model": "optimistic serialized slice readout; excludes programming, DAC, optical energy, digital reconstruction and security overhead except hypothetical fixed allowance"
+  },
+  "results": {
+    "40": [
+      {
+        "base": 2,
+        "slices": 11,
+        "amplitude_bound": 768,
+        "noise_bits": 14,
+        "equivalent_enob": 13.207518749639423,
+        "adc_only_nJ": 266.3740797809438,
+        "latency_us": {
+          "1": 11.684000000000001,
+          "4": 3.236,
+          "16": 1.124,
+          "64": 0.5960000000000001
+        },
+        "min_lanes_4p2us": 4,
+        "min_lanes_1us": 20,
+        "fom_fJ_for_100nJ": 3.7541190224753205,
+        "fOM_fJ_for_30nJ": 1.1262357067425963
+      },
+      {
+        "base": 4,
+        "slices": 6,
+        "amplitude_bound": 2304,
+        "noise_bits": 16,
+        "equivalent_enob": 15.207518749639423,
+        "adc_only_nJ": 581.1798104311503,
+        "latency_us": {
+          "1": 6.464,
+          "4": 1.8560000000000003,
+          "16": 0.7040000000000001,
+          "64": 0.41600000000000004
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 10,
+        "fom_fJ_for_100nJ": 1.7206378853011886,
+        "fOM_fJ_for_30nJ": 0.5161913655903565
+      },
+      {
+        "base": 8,
+        "slices": 4,
+        "amplitude_bound": 5376,
+        "noise_bits": 17,
+        "equivalent_enob": 16.207518749639423,
+        "adc_only_nJ": 774.9064139082002,
+        "latency_us": {
+          "1": 4.376,
+          "4": 1.304,
+          "16": 0.536,
+          "64": 0.34400000000000003
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 6,
+        "fom_fJ_for_100nJ": 1.2904784139758914,
+        "fOM_fJ_for_30nJ": 0.38714352419276743
+      },
+      {
+        "base": 16,
+        "slices": 3,
+        "amplitude_bound": 11520,
+        "noise_bits": 18,
+        "equivalent_enob": 17.207518749639423,
+        "adc_only_nJ": 1162.3596208623005,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.8603189426505943,
+        "fOM_fJ_for_30nJ": 0.25809568279517825
+      },
+      {
+        "base": 32,
+        "slices": 3,
+        "amplitude_bound": 23808,
+        "noise_bits": 19,
+        "equivalent_enob": 18.207518749639423,
+        "adc_only_nJ": 2324.719241724601,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.43015947132529714,
+        "fOM_fJ_for_30nJ": 0.12904784139758912
+      },
+      {
+        "base": 64,
+        "slices": 2,
+        "amplitude_bound": 48384,
+        "noise_bits": 20,
+        "equivalent_enob": 19.207518749639423,
+        "adc_only_nJ": 3099.6256556328008,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.32261960349397284,
+        "fOM_fJ_for_30nJ": 0.09678588104819186
+      },
+      {
+        "base": 256,
+        "slices": 2,
+        "amplitude_bound": 195840,
+        "noise_bits": 22,
+        "equivalent_enob": 21.207518749639423,
+        "adc_only_nJ": 12398.502622531203,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.08065490087349321,
+        "fOM_fJ_for_30nJ": 0.024196470262047964
+      },
+      {
+        "base": 2048,
+        "slices": 1,
+        "amplitude_bound": 1277952,
+        "noise_bits": 25,
+        "equivalent_enob": 24.207518749639423,
+        "adc_only_nJ": 49594.01049012481,
+        "latency_us": {
+          "1": 1.244,
+          "4": 0.47600000000000003,
+          "16": 0.284,
+          "64": 0.236
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 2,
+        "fom_fJ_for_100nJ": 0.020163725218373302,
+        "fOM_fJ_for_30nJ": 0.006049117565511991
+      }
+    ],
+    "64": [
+      {
+        "base": 2,
+        "slices": 11,
+        "amplitude_bound": 768,
+        "noise_bits": 14,
+        "equivalent_enob": 13.207518749639423,
+        "adc_only_nJ": 266.3740797809438,
+        "latency_us": {
+          "1": 11.684000000000001,
+          "4": 3.236,
+          "16": 1.124,
+          "64": 0.5960000000000001
+        },
+        "min_lanes_4p2us": 4,
+        "min_lanes_1us": 20,
+        "fom_fJ_for_100nJ": 3.7541190224753205,
+        "fOM_fJ_for_30nJ": 1.1262357067425963
+      },
+      {
+        "base": 4,
+        "slices": 6,
+        "amplitude_bound": 2304,
+        "noise_bits": 16,
+        "equivalent_enob": 15.207518749639423,
+        "adc_only_nJ": 581.1798104311503,
+        "latency_us": {
+          "1": 6.464,
+          "4": 1.8560000000000003,
+          "16": 0.7040000000000001,
+          "64": 0.41600000000000004
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 10,
+        "fom_fJ_for_100nJ": 1.7206378853011886,
+        "fOM_fJ_for_30nJ": 0.5161913655903565
+      },
+      {
+        "base": 8,
+        "slices": 4,
+        "amplitude_bound": 5376,
+        "noise_bits": 17,
+        "equivalent_enob": 16.207518749639423,
+        "adc_only_nJ": 774.9064139082002,
+        "latency_us": {
+          "1": 4.376,
+          "4": 1.304,
+          "16": 0.536,
+          "64": 0.34400000000000003
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 6,
+        "fom_fJ_for_100nJ": 1.2904784139758914,
+        "fOM_fJ_for_30nJ": 0.38714352419276743
+      },
+      {
+        "base": 16,
+        "slices": 3,
+        "amplitude_bound": 11520,
+        "noise_bits": 18,
+        "equivalent_enob": 17.207518749639423,
+        "adc_only_nJ": 1162.3596208623005,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.8603189426505943,
+        "fOM_fJ_for_30nJ": 0.25809568279517825
+      },
+      {
+        "base": 32,
+        "slices": 3,
+        "amplitude_bound": 23808,
+        "noise_bits": 19,
+        "equivalent_enob": 18.207518749639423,
+        "adc_only_nJ": 2324.719241724601,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.43015947132529714,
+        "fOM_fJ_for_30nJ": 0.12904784139758912
+      },
+      {
+        "base": 64,
+        "slices": 2,
+        "amplitude_bound": 48384,
+        "noise_bits": 20,
+        "equivalent_enob": 19.207518749639423,
+        "adc_only_nJ": 3099.6256556328008,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.32261960349397284,
+        "fOM_fJ_for_30nJ": 0.09678588104819186
+      },
+      {
+        "base": 256,
+        "slices": 2,
+        "amplitude_bound": 195840,
+        "noise_bits": 22,
+        "equivalent_enob": 21.207518749639423,
+        "adc_only_nJ": 12398.502622531203,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.08065490087349321,
+        "fOM_fJ_for_30nJ": 0.024196470262047964
+      },
+      {
+        "base": 2048,
+        "slices": 1,
+        "amplitude_bound": 1277952,
+        "noise_bits": 25,
+        "equivalent_enob": 24.207518749639423,
+        "adc_only_nJ": 49594.01049012481,
+        "latency_us": {
+          "1": 1.244,
+          "4": 0.47600000000000003,
+          "16": 0.284,
+          "64": 0.236
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 2,
+        "fom_fJ_for_100nJ": 0.020163725218373302,
+        "fOM_fJ_for_30nJ": 0.006049117565511991
+      }
+    ],
+    "128": [
+      {
+        "base": 2,
+        "slices": 11,
+        "amplitude_bound": 768,
+        "noise_bits": 15,
+        "equivalent_enob": 14.207518749639423,
+        "adc_only_nJ": 532.7481595618876,
+        "latency_us": {
+          "1": 11.684000000000001,
+          "4": 3.236,
+          "16": 1.124,
+          "64": 0.5960000000000001
+        },
+        "min_lanes_4p2us": 4,
+        "min_lanes_1us": 20,
+        "fom_fJ_for_100nJ": 1.8770595112376602,
+        "fOM_fJ_for_30nJ": 0.5631178533712982
+      },
+      {
+        "base": 4,
+        "slices": 6,
+        "amplitude_bound": 2304,
+        "noise_bits": 16,
+        "equivalent_enob": 15.207518749639423,
+        "adc_only_nJ": 581.1798104311503,
+        "latency_us": {
+          "1": 6.464,
+          "4": 1.8560000000000003,
+          "16": 0.7040000000000001,
+          "64": 0.41600000000000004
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 10,
+        "fom_fJ_for_100nJ": 1.7206378853011886,
+        "fOM_fJ_for_30nJ": 0.5161913655903565
+      },
+      {
+        "base": 8,
+        "slices": 4,
+        "amplitude_bound": 5376,
+        "noise_bits": 18,
+        "equivalent_enob": 17.207518749639423,
+        "adc_only_nJ": 1549.8128278164004,
+        "latency_us": {
+          "1": 4.376,
+          "4": 1.304,
+          "16": 0.536,
+          "64": 0.34400000000000003
+        },
+        "min_lanes_4p2us": 2,
+        "min_lanes_1us": 6,
+        "fom_fJ_for_100nJ": 0.6452392069879457,
+        "fOM_fJ_for_30nJ": 0.19357176209638371
+      },
+      {
+        "base": 16,
+        "slices": 3,
+        "amplitude_bound": 11520,
+        "noise_bits": 19,
+        "equivalent_enob": 18.207518749639423,
+        "adc_only_nJ": 2324.719241724601,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.43015947132529714,
+        "fOM_fJ_for_30nJ": 0.12904784139758912
+      },
+      {
+        "base": 32,
+        "slices": 3,
+        "amplitude_bound": 23808,
+        "noise_bits": 20,
+        "equivalent_enob": 19.207518749639423,
+        "adc_only_nJ": 4649.438483449202,
+        "latency_us": {
+          "1": 3.3320000000000003,
+          "4": 1.0280000000000002,
+          "16": 0.452,
+          "64": 0.308
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 5,
+        "fom_fJ_for_100nJ": 0.21507973566264857,
+        "fOM_fJ_for_30nJ": 0.06452392069879456
+      },
+      {
+        "base": 64,
+        "slices": 2,
+        "amplitude_bound": 48384,
+        "noise_bits": 21,
+        "equivalent_enob": 20.207518749639423,
+        "adc_only_nJ": 6199.2513112656015,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.16130980174698642,
+        "fOM_fJ_for_30nJ": 0.04839294052409593
+      },
+      {
+        "base": 256,
+        "slices": 2,
+        "amplitude_bound": 195840,
+        "noise_bits": 23,
+        "equivalent_enob": 22.207518749639423,
+        "adc_only_nJ": 24797.005245062406,
+        "latency_us": {
+          "1": 2.288,
+          "4": 0.7520000000000001,
+          "16": 0.368,
+          "64": 0.272
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 3,
+        "fom_fJ_for_100nJ": 0.040327450436746605,
+        "fOM_fJ_for_30nJ": 0.012098235131023982
+      },
+      {
+        "base": 2048,
+        "slices": 1,
+        "amplitude_bound": 1277952,
+        "noise_bits": 26,
+        "equivalent_enob": 25.207518749639423,
+        "adc_only_nJ": 99188.02098024962,
+        "latency_us": {
+          "1": 1.244,
+          "4": 0.47600000000000003,
+          "16": 0.284,
+          "64": 0.236
+        },
+        "min_lanes_4p2us": 1,
+        "min_lanes_1us": 2,
+        "fom_fJ_for_100nJ": 0.010081862609186651,
+        "fOM_fJ_for_30nJ": 0.0030245587827559955
+      }
+    ]
+  }
+}
