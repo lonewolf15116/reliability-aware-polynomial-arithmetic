@@ -1,0 +1,118 @@
+{
+  "faults": {
+    "0": {
+      "count": 1200,
+      "accept": 1200,
+      "repair": 0,
+      "fallback": 0,
+      "wrong": 0,
+      "name": "no_noise",
+      "weighted_median_cost_proxy_us": 3.066091309,
+      "budget_full_us": 2.203931152,
+      "budget_cached_us": 0.18817675700000036
+    },
+    "1": {
+      "count": 1200,
+      "accept": 759,
+      "repair": 344,
+      "fallback": 97,
+      "wrong": 0,
+      "name": "gaussian_015",
+      "weighted_median_cost_proxy_us": 3.892201367019167,
+      "budget_full_us": 1.3778210939808329,
+      "budget_cached_us": -0.6379333010191668
+    },
+    "2": {
+      "count": 1200,
+      "accept": 68,
+      "repair": 194,
+      "fallback": 938,
+      "wrong": 0,
+      "name": "gaussian_018",
+      "weighted_median_cost_proxy_us": 6.713930643238333,
+      "budget_full_us": -1.4439081822383333,
+      "budget_cached_us": -3.459662577238333
+    },
+    "3": {
+      "count": 1200,
+      "accept": 988,
+      "repair": 102,
+      "fallback": 110,
+      "wrong": 0,
+      "name": "ar1_09",
+      "weighted_median_cost_proxy_us": 3.603692378288333,
+      "budget_full_us": 1.6663300827116667,
+      "budget_cached_us": -0.34942431228833293
+    },
+    "4": {
+      "count": 1200,
+      "accept": 224,
+      "repair": 190,
+      "fallback": 786,
+      "wrong": 0,
+      "name": "random_common_bias",
+      "weighted_median_cost_proxy_us": 6.160829176765,
+      "budget_full_us": -0.8908067157649997,
+      "budget_cached_us": -2.9065611107649993
+    },
+    "5": {
+      "count": 1200,
+      "accept": 56,
+      "repair": 174,
+      "fallback": 970,
+      "wrong": 0,
+      "name": "systematic_bias",
+      "weighted_median_cost_proxy_us": 6.801492129251667,
+      "budget_full_us": -1.5314696682516669,
+      "budget_cached_us": -3.5472240632516665
+    },
+    "6": {
+      "count": 1200,
+      "accept": 0,
+      "repair": 1,
+      "fallback": 1199,
+      "wrong": 0,
+      "name": "burst_up_to_8",
+      "weighted_median_cost_proxy_us": 7.386706193470832,
+      "budget_full_us": -2.1166837324708316,
+      "budget_cached_us": -4.132438127470831
+    },
+    "7": {
+      "count": 1200,
+      "accept": 0,
+      "repair": 1200,
+      "fallback": 0,
+      "wrong": 0,
+      "name": "single_error",
+      "weighted_median_cost_proxy_us": 4.728932617000001,
+      "budget_full_us": 0.5410898439999992,
+      "budget_cached_us": -1.4746645510000005
+    },
+    "8": {
+      "count": 1200,
+      "accept": 0,
+      "repair": 0,
+      "fallback": 1200,
+      "wrong": 0,
+      "name": "two_cancelling_errors",
+      "weighted_median_cost_proxy_us": 7.388922851999999,
+      "budget_full_us": -2.1189003909999995,
+      "budget_cached_us": -4.134654785999999
+    }
+  },
+  "timing_median_us": {
+    "0": 5.270022461,
+    "1": 3.2542680660000003,
+    "2": 5.231689941,
+    "3": 49.566367676,
+    "4": 1.03785791,
+    "5": 3.066091309,
+    "6": 4.728932617000001,
+    "7": 7.388922851999999,
+    "8": 3.0837260740000003,
+    "9": 6.4586791990000005
+  },
+  "verifier_speedup": 5.040853753284975,
+  "soundness_bits_two_attempts": 175.04517249975467,
+  "notes": "Timing is same-host replication; weighted medians are proxy, not measured mixed-workload means. Test randomness is deterministic; no production security or physical acceleration claimed."
+}
