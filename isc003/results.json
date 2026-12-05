@@ -1,0 +1,171 @@
+{
+  "seed": 20261205,
+  "n": 256,
+  "q": 3329,
+  "products": 256,
+  "coefficients": 65536,
+  "noise_model": "independent Gaussian output noise, sigma=worst_case_absolute_slice_bound * 2**(-b); ideal nearest-integer readout; no additional ADC error",
+  "target_union_bound": 9.094947017729282e-13,
+  "methods": {
+    "2": {
+      "slices": 11,
+      "max_bound": 768,
+      "max_noiseless_fft_error": 2.1316282072803006e-14,
+      "sufficient_noise_bits_union_bound": 14,
+      "runs": {
+        "8": {
+          "correct_coefficients": 17,
+          "exact_products": 0
+        },
+        "12": {
+          "correct_coefficients": 60219,
+          "exact_products": 0
+        },
+        "16": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "20": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "24": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "28": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        }
+      }
+    },
+    "4": {
+      "slices": 6,
+      "max_bound": 2304,
+      "max_noiseless_fft_error": 5.684341886080802e-14,
+      "sufficient_noise_bits_union_bound": 16,
+      "runs": {
+        "8": {
+          "correct_coefficients": 22,
+          "exact_products": 0
+        },
+        "12": {
+          "correct_coefficients": 6228,
+          "exact_products": 0
+        },
+        "16": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "20": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "24": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "28": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        }
+      }
+    },
+    "16": {
+      "slices": 3,
+      "max_bound": 11520,
+      "max_noiseless_fft_error": 2.2737367544323206e-13,
+      "sufficient_noise_bits_union_bound": 18,
+      "runs": {
+        "8": {
+          "correct_coefficients": 15,
+          "exact_products": 0
+        },
+        "12": {
+          "correct_coefficients": 435,
+          "exact_products": 0
+        },
+        "16": {
+          "correct_coefficients": 64978,
+          "exact_products": 35
+        },
+        "20": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "24": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "28": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        }
+      }
+    },
+    "256": {
+      "slices": 2,
+      "max_bound": 195840,
+      "max_noiseless_fft_error": 3.637978807091713e-12,
+      "sufficient_noise_bits_union_bound": 22,
+      "runs": {
+        "8": {
+          "correct_coefficients": 27,
+          "exact_products": 0
+        },
+        "12": {
+          "correct_coefficients": 199,
+          "exact_products": 0
+        },
+        "16": {
+          "correct_coefficients": 8693,
+          "exact_products": 0
+        },
+        "20": {
+          "correct_coefficients": 65064,
+          "exact_products": 39
+        },
+        "24": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "28": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        }
+      }
+    },
+    "2048": {
+      "slices": 1,
+      "max_bound": 1277952,
+      "max_noiseless_fft_error": 2.1827872842550278e-11,
+      "sufficient_noise_bits_union_bound": 25,
+      "runs": {
+        "8": {
+          "correct_coefficients": 25,
+          "exact_products": 0
+        },
+        "12": {
+          "correct_coefficients": 84,
+          "exact_products": 0
+        },
+        "16": {
+          "correct_coefficients": 1345,
+          "exact_products": 0
+        },
+        "20": {
+          "correct_coefficients": 20917,
+          "exact_products": 0
+        },
+        "24": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        },
+        "28": {
+          "correct_coefficients": 65536,
+          "exact_products": 256
+        }
+      }
+    }
+  }
+}
