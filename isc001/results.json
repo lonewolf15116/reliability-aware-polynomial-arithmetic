@@ -1,0 +1,71 @@
+{
+  "model": "unit-weight path, binary diagonal, exact integer characteristic coefficients",
+  "exhaustive": [
+    {
+      "n": 6,
+      "secrets": 64,
+      "distinct_spectra": 36,
+      "singleton_secrets": 8,
+      "max_preimages": 2,
+      "mean_candidates_uniform_secret": 1.875
+    },
+    {
+      "n": 8,
+      "secrets": 256,
+      "distinct_spectra": 134,
+      "singleton_secrets": 16,
+      "max_preimages": 4,
+      "mean_candidates_uniform_secret": 2.0
+    },
+    {
+      "n": 10,
+      "secrets": 1024,
+      "distinct_spectra": 526,
+      "singleton_secrets": 32,
+      "max_preimages": 4,
+      "mean_candidates_uniform_secret": 1.984375
+    },
+    {
+      "n": 12,
+      "secrets": 4096,
+      "distinct_spectra": 2072,
+      "singleton_secrets": 64,
+      "max_preimages": 4,
+      "mean_candidates_uniform_secret": 2.0
+    },
+    {
+      "n": 14,
+      "secrets": 16384,
+      "distinct_spectra": 8231,
+      "singleton_secrets": 128,
+      "max_preimages": 4,
+      "mean_candidates_uniform_secret": 2.00439453125
+    }
+  ],
+  "probe_recovery": [
+    {
+      "n": 8,
+      "trials": 25,
+      "exact_recoveries": 25,
+      "spectra_per_trial": 9
+    },
+    {
+      "n": 16,
+      "trials": 25,
+      "exact_recoveries": 25,
+      "spectra_per_trial": 17
+    },
+    {
+      "n": 32,
+      "trials": 25,
+      "exact_recoveries": 25,
+      "spectra_per_trial": 33
+    },
+    {
+      "n": 64,
+      "trials": 25,
+      "exact_recoveries": 25,
+      "spectra_per_trial": 65
+    }
+  ]
+}
