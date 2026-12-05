@@ -1,0 +1,75 @@
+{
+  "model": "full integer linear convolution with iid Gaussian coefficient readout noise; not hardware",
+  "seed": 20261205,
+  "verification_seed": 519,
+  "p": 2305843009213693951,
+  "n": 256,
+  "rows": [
+    {
+      "sigma": 0.1,
+      "trials": 1000,
+      "accept": 999,
+      "repair": 1,
+      "fallback": 0,
+      "incorrect_accepted": 0,
+      "zero_error": 999,
+      "one_error": 1,
+      "multi_error": 0
+    },
+    {
+      "sigma": 0.15,
+      "trials": 1000,
+      "accept": 661,
+      "repair": 262,
+      "fallback": 77,
+      "incorrect_accepted": 0,
+      "zero_error": 661,
+      "one_error": 262,
+      "multi_error": 77
+    },
+    {
+      "sigma": 0.18,
+      "trials": 1000,
+      "accept": 63,
+      "repair": 160,
+      "fallback": 777,
+      "incorrect_accepted": 0,
+      "zero_error": 63,
+      "one_error": 160,
+      "multi_error": 777
+    },
+    {
+      "sigma": 0.2,
+      "trials": 1000,
+      "accept": 2,
+      "repair": 10,
+      "fallback": 988,
+      "incorrect_accepted": 0,
+      "zero_error": 2,
+      "one_error": 10,
+      "multi_error": 988
+    },
+    {
+      "sigma": 0.25,
+      "trials": 1000,
+      "accept": 0,
+      "repair": 0,
+      "fallback": 1000,
+      "incorrect_accepted": 0,
+      "zero_error": 0,
+      "one_error": 0,
+      "multi_error": 1000
+    },
+    {
+      "sigma": 0.3,
+      "trials": 1000,
+      "accept": 0,
+      "repair": 0,
+      "fallback": 1000,
+      "incorrect_accepted": 0,
+      "zero_error": 0,
+      "one_error": 0,
+      "multi_error": 1000
+    }
+  ]
+}
